@@ -80,25 +80,15 @@ The automated tests cover expiry boundaries, days text, alphabetical sorting, th
 
 ## Screenshots
 
-### Home screen
+Screenshots captured from the application running on an Android phone.
 
-![Home screen](screenshots/home.png)
+| Home screen | Add item screen |
+| --- | --- |
+| <img src="screenshots/home.jpg" alt="Home screen" width="260"> | <img src="screenshots/add.jpg" alt="Add item screen" width="260"> |
 
-### Add item screen
-
-![Add item screen](screenshots/add.png)
-
-### Edit item screen
-
-![Edit item screen](screenshots/edit.png)
-
-### Item details screen
-
-![Item details screen](screenshots/details.png)
-
-### Delete confirmation dialog
-
-![Delete confirmation dialog](screenshots/delete.png)
+| Item details | Delete confirmation |
+| --- | --- |
+| <img src="screenshots/details.jpg" alt="Item details screen" width="260"> | <img src="screenshots/delete.jpg" alt="Delete confirmation dialog" width="260"> |
 
 ## Future improvement
 
