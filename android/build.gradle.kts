@@ -15,6 +15,12 @@ subprojects {
     val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
+// Use the fully installed NDK for plugin modules too (local NDK 28.2 download is broken).
+subprojects {
+    afterEvaluate {
+        (extensions.findByName("android") as? com.android.build.gradle.BaseExtension)?.ndkVersion = "30.0.16248370"
+    }
+}
 subprojects {
     project.evaluationDependsOn(":app")
 }

@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'screens/home_screen.dart';
 
-void main() => runApp(const PocketPantryApp());
+void main() {
+  runApp(const PocketPantryApp());
+}
 
 class PocketPantryApp extends StatelessWidget {
   const PocketPantryApp({super.key});
@@ -10,11 +13,12 @@ class PocketPantryApp extends StatelessWidget {
     return MaterialApp(
       title: 'PocketPantry',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.green)),
-      home: Scaffold(
-        appBar: AppBar(title: const Text('PocketPantry')),
-        body: const Center(child: Text('Welcome to PocketPantry')),
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.green,
+        ),
       ),
+      home: const HomeScreen(),
     );
   }
 }
