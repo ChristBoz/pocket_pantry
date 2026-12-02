@@ -1,8 +1,8 @@
 # PocketPantry
 
 **Course:** GIN528 – Mobile Programming  
-**Student name:** [Your full name]  
-**Student ID:** [Your student ID]
+**Student name:** Christ Bozikian 
+**Student ID:** 202401398
 
 ## Personalized rules
 
